@@ -1,0 +1,23 @@
+{
+  "patient_summary": "I have a high fever from 2-3 months and so much stomach pain.",
+  "reported_symptoms": [
+    "high fever",
+    "stomach pain"
+  ],
+  "symptom_duration": "2 days",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "severe breathing difficulty",
+    "chest pain + abnormal HR"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Fever > 39°C, heart_rate > 120, persistent vomiting, severe pain",
+  "confidence": 0.8
+}

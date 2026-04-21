@@ -1,0 +1,24 @@
+{
+  "patient_summary": "Patient has been taking medication for 10 days and has experienced gastrointestinal issues with fever, vomiting, and chest pain.",
+  "reported_symptoms": [
+    "fever",
+    "vomiting"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [
+    "gastrointestinal issues"
+  ],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "gastrointestinal issues"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Patient's symptoms are consistent with gastrointestinal issues, which may be related to their medication regimen.",
+  "confidence": 0.8
+}

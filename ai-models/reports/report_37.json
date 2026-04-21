@@ -1,0 +1,21 @@
+{
+  "patient_summary": "I am getting fever from the last 10 days and my throat hurts.",
+  "reported_symptoms": [
+    "fever"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "throat hurts"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "fever and throat hurts",
+  "confidence": 0.8
+}

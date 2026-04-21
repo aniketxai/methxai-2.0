@@ -1,0 +1,20 @@
+{
+  "patient_summary": "Rule-based assessment (AI model unavailable). Patient presents with fever for approximately unknown. Vitals: HR 95.0 bpm, Temp 37.5°C, SpO2 97.0%.",
+  "reported_symptoms": [
+    "fever"
+  ],
+  "symptom_duration": "unknown",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [],
+  "triage_priority": "normal",
+  "reason_for_priority": "Mild symptoms; vitals within acceptable range. Routine assessment.",
+  "confidence": 0.75,
+  "_generated_by": "rule_based_fallback"
+}

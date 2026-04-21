@@ -1,0 +1,21 @@
+{
+  "patient_summary": "Patient reported a mild symptom of not knowing where they got an award.",
+  "reported_symptoms": [
+    "mild symptom"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "mild symptom"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Patient reported a mild symptom.",
+  "confidence": 0.8
+}

@@ -1,0 +1,21 @@
+{
+  "patient_summary": "I have been sick for 10 days and I have a headache.",
+  "reported_symptoms": [
+    "headache"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "mild symptoms"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Mild headache.",
+  "confidence": 0.8
+}

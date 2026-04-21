@@ -1,0 +1,24 @@
+{
+  "patient_summary": "Patient presented with symptoms of food poisoning and is experiencing mild to moderate respiratory distress.",
+  "reported_symptoms": [
+    "Food Poisoning",
+    "Respiratory issues"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [
+    "Gastrointestinal issues"
+  ],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "Mild respiratory distress"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Symptoms of food poisoning and mild to moderate respiratory distress.",
+  "confidence": 0.8
+}

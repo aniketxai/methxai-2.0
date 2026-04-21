@@ -1,0 +1,22 @@
+{
+  "patient_summary": "Patient presented with fever and chest pain, which is consistent with a respiratory infection.",
+  "reported_symptoms": [
+    "fever",
+    "chest_pain"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "severe_breathing_difficulty"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "The patient's symptoms and vitals suggest a respiratory infection, which requires immediate attention.",
+  "confidence": 0.8
+}

@@ -1,0 +1,22 @@
+{
+  "patient_summary": "Patient presents with abdominal pain and tummy ache, likely due to food poisoning.",
+  "reported_symptoms": [
+    "Abdominal pain",
+    "Tummy ache"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "Food poisoning"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "The patient's symptoms suggest food poisoning, which is a high priority condition.",
+  "confidence": 0.8
+}

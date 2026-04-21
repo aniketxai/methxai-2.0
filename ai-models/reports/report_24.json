@@ -1,0 +1,20 @@
+{
+  "patient_summary": "Rule-based assessment (AI model unavailable). Patient presents with vomiting for approximately unknown. Vitals: HR 95.0 bpm, Temp 37.5°C, SpO2 97.0%.",
+  "reported_symptoms": [
+    "vomiting"
+  ],
+  "symptom_duration": "unknown",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [],
+  "triage_priority": "urgent",
+  "reason_for_priority": "Persistent vomiting — risk of dehydration.",
+  "confidence": 0.8,
+  "_generated_by": "rule_based_fallback"
+}

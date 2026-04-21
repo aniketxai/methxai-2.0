@@ -1,0 +1,22 @@
+{
+  "patient_summary": "Patient is experiencing severe respiratory symptoms and high fever for two months.",
+  "reported_symptoms": [
+    "fever",
+    "high fever"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "severe breathing difficulty"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Patient's symptoms are consistent with a high fever and severe respiratory distress.",
+  "confidence": 0.8
+}

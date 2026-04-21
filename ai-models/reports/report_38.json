@@ -1,0 +1,24 @@
+{
+  "patient_summary": "Patient presented with symptoms of fever and chest pain, warranting urgent attention.",
+  "reported_symptoms": [
+    "fever",
+    "chest_pain"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [
+    "sensitive_to_cold"
+  ],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "severe_breathing_difficulty"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Patient's symptoms suggest a high risk of serious complications.",
+  "confidence": 0.8
+}

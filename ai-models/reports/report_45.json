@@ -1,0 +1,22 @@
+{
+  "patient_summary": "Patient presented with symptoms of cough and vomiting, with a reported duration of 2 days.",
+  "reported_symptoms": [
+    "cough",
+    "vomiting"
+  ],
+  "symptom_duration": "2 days",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "no additional information provided"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "No clear indication of urgency.",
+  "confidence": 0.8
+}

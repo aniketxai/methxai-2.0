@@ -1,0 +1,22 @@
+{
+  "patient_summary": "I am experiencing persistent hunger for 10 days.",
+  "reported_symptoms": [
+    "I am hungry for 10 days.",
+    "I have mild symptoms"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "persistent hunger for 10 days."
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "The patient's symptoms are consistent with a medical emergency.",
+  "confidence": 0.8
+}
