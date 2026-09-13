@@ -1,0 +1,21 @@
+{
+  "patient_summary": "I'm suffering from high fever.",
+  "reported_symptoms": [
+    "high fever"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "suffering from high fever"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "high fever",
+  "confidence": 0.8
+}

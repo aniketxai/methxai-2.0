@@ -1,0 +1,22 @@
+{
+  "patient_summary": "Adilo Bidya Ujwa Var is experiencing chest pain and abnormal heart rate.",
+  "reported_symptoms": [
+    "chest pain",
+    "abnormal heart rate"
+  ],
+  "symptom_duration": "2",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "chest pain"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "Mild symptoms and chest pain.",
+  "confidence": 0.8
+}

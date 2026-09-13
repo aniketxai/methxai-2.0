@@ -1,0 +1,21 @@
+{
+  "patient_summary": "Patient presented with mild symptoms and vitals within normal range.",
+  "reported_symptoms": [
+    "mild symptoms"
+  ],
+  "symptom_duration": "2 days",
+  "risk_factors": [],
+  "vitals": {
+    "heart_rate": 95,
+    "blood_pressure": "120/80",
+    "temperature": 37.5,
+    "spo2": 97,
+    "respiratory_rate": 18
+  },
+  "clinical_flags": [
+    "no flags"
+  ],
+  "triage_priority": "normal",
+  "reason_for_priority": "No clear clinical reasoning provided.",
+  "confidence": 0.8
+}
