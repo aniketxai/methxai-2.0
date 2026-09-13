@@ -426,14 +426,21 @@ static void api_ir_timeout_cb(lv_timer_t *t) {
   apiStopIrWait();
 }
 
+static void runAllMotorsAndPill() {
+  Serial.println("🚀 Running ALL motors + Pill Stepper for Triage!");
+  sendToUNO("M3 ON");
+  delay(100);
+  sendToUNO("M4 ON");
+  delay(100);
+  sendToUNO("R0 ON");
+  delay(100);
+  sendToUNO("R1 ON");
+  delay(100);
+  sendToUNO("STEP 512");
+}
+
 static void runMotorOnlyForMotorId(int motor) {
-  if      (motor == 1) sendToUNO("M3 ON");
-  else if (motor == 2) sendToUNO("M4 ON");
-  else if (motor == 3) sendToUNO("R0 ON");
-  else if (motor == 4) sendToUNO("R1 ON");
-  else if (motor == 5) sendToUNO("R4 ON");
-  else if (motor == 6) { sendToUNO("M3 ON"); delay(100); sendToUNO("STEP 512"); }
-  else Serial.println("⚠️ No motor mapping");
+  runAllMotorsAndPill();
 }
 
 static void startApiDispenseSequence(int motor) {
@@ -504,10 +511,8 @@ static void screen12_hold_done_cb(lv_timer_t *t) {
   (void)t;
   if (t_screen12_hold) { lv_timer_del(t_screen12_hold); t_screen12_hold = NULL; }
   lv_disp_load_scr(ui_Screen6);
-  if (pendingMotor > 0) {
-    startApiDispenseSequence(pendingMotor);
-    pendingMotor = -1;
-  }
+  startApiDispenseSequence(1);
+  pendingMotor = -1;
 }
 
 static int medicineToMotor(const String &name) {
@@ -764,9 +769,9 @@ void loop() {
   // ── Step 3: arm the 1-minute Screen12 hold timer once audio starts ──
   // Screen12 stays visible for SCREEN12_HOLD_MS (60s) regardless of audio length
   if (triageReady && audioStarted && !screen12HoldSet) {
-    pendingMotor = medicineToMotor(gTriage.med1_name);
-    Serial.printf("⏱ Screen12 hold: %lums | motor=%d (%s)\n",
-                  SCREEN12_HOLD_MS, pendingMotor, gTriage.med1_name.c_str());
+    pendingMotor = 1;
+    Serial.printf("⏱ Screen12 hold: %lums | Dispensing ALL motors + Pill Stepper (%s)\n",
+                  SCREEN12_HOLD_MS, gTriage.med1_name.c_str());
 
     if (t_screen12_hold) { lv_timer_del(t_screen12_hold); t_screen12_hold = NULL; }
     t_screen12_hold = lv_timer_create(screen12_hold_done_cb, SCREEN12_HOLD_MS, NULL);
